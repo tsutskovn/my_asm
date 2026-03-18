@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "asm",
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"sstream": "cpp",
+			"__config": "cpp",
+			"cstdio": "cpp"
+		}
+	}
+}

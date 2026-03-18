@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "sstream": "cpp",
+        "__config": "cpp",
+        "cstdio": "cpp"
+    },
+    "editor.fontSize": 17
+}
